@@ -1,0 +1,27 @@
+{
+    "name": "rag-from-scratch-ts",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "tsx src/index.ts",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/FuradWho/rag-from-scratch-ts.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/FuradWho/rag-from-scratch-ts/issues"
+    },
+    "homepage": "https://github.com/FuradWho/rag-from-scratch-ts#readme",
+    "devDependencies": {
+        "@types/node": "^25.4.0",
+        "tsx": "^4.21.0",
+        "typescript": "^5.9.3"
+    }
+}

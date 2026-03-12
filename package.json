@@ -14,7 +14,7 @@
     "keywords": [],
     "author": "",
     "license": "ISC",
-    "type": "commonjs",
+    "type": "module",
     "bugs": {
         "url": "https://github.com/FuradWho/rag-from-scratch-ts/issues"
     },
@@ -23,5 +23,10 @@
         "@types/node": "^25.4.0",
         "tsx": "^4.21.0",
         "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "chromadb": "^3.3.3",
+        "dotenv": "^17.3.1"
     }
 }

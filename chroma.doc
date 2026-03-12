@@ -1,0 +1,5 @@
+docker run -d \
+  --name chromadb \
+  -p 8000:8000 \
+  -v /Users/furad/dockers/chroma:/chroma/chroma \
+  chromadb/chroma:latest
